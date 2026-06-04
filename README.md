@@ -1,5 +1,5 @@
 # Student Performance Analytics System
-
+# Updated project structure and repository cleanup.
 A terminal-based analytics application built using Python, SQLite, Pandas, JSON, CSV, and Matplotlib.
 
 ## Features
