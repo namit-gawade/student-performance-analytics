@@ -1,0 +1,72 @@
+[
+    {
+        "roll_number": "101",
+        "name": "Namit",
+        "subject": "Python",
+        "marks": 95,
+        "attendance": 90
+    },
+    {
+        "roll_number": "102",
+        "name": "Rahul",
+        "subject": "Math",
+        "marks": 80,
+        "attendance": 88
+    },
+    {
+        "roll_number": "103",
+        "name": "Aman",
+        "subject": "Physics",
+        "marks": 72,
+        "attendance": 77
+    },
+    {
+        "roll_number": "104",
+        "name": "Priya",
+        "subject": "Python",
+        "marks": 99,
+        "attendance": 96
+    },
+    {
+        "roll_number": "105",
+        "name": "Sneha",
+        "subject": "History",
+        "marks": 86,
+        "attendance": 82
+    },
+    {
+        "roll_number": "106",
+        "name": "Arjun",
+        "subject": "Chemistry",
+        "marks": 91,
+        "attendance": 85
+    },
+    {
+        "roll_number": "107",
+        "name": "Karan",
+        "subject": "Math",
+        "marks": 67,
+        "attendance": 70
+    },
+    {
+        "roll_number": "108",
+        "name": "Meera",
+        "subject": "Biology",
+        "marks": 93,
+        "attendance": 94
+    },
+    {
+        "roll_number": "109",
+        "name": "Riya",
+        "subject": "English",
+        "marks": 78,
+        "attendance": 80
+    },
+    {
+        "roll_number": "110",
+        "name": "Vikram",
+        "subject": "Physics",
+        "marks": 84,
+        "attendance": 89
+    }
+]
